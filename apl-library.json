@@ -1,20 +1,20 @@
 {
-  "name": "kas",
-  "package": "kas",
-  "version": "1.0.0",
-  "title": "مكتبة kas — مكتبة kas للغة APL للغة APL",
-  "description": "مكتبة kas للغة APL. كلمات عربية للغة APL تلف حزمة kas.",
-  "entry": "kas_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "kas"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "kas"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-kas"
+ "name": "kas",
+ "package": "kas",
+ "version": "1.0.0",
+ "title": "مكتبة kas للغة APL",
+ "description": "مكتبة kas للغة APL. كلمات عربية للغة APL تلف حزمة kas.",
+ "entry": "kas_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "kas"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "kas"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-kas"
 }
