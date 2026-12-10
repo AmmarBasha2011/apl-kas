@@ -3,7 +3,7 @@
  "package": "kas",
  "version": "1.0.0",
  "title": "مكتبة kas للغة APL",
- "description": "مكتبة kas للغة APL. كلمات عربية للغة APL تلف حزمة kas.",
+ "description": "تهيئة مشاريع bitbake بأسماء عربية: قراءة الإعداد وكشف المستودعات الناقصة.",
  "entry": "kas_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
